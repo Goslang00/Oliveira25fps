@@ -1,0 +1,175 @@
+/* From Uiverse.io by Vosoone */ 
+.main-container {
+  color: hsl(240, 100%, 25%);
+  position: fixed;
+  inset: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  z-index: 1;
+  background: transparent;
+}
+
+
+
+.loader {
+  width: 1500px;
+  max-width: 200vw;
+  height: auto;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.loader svg {
+  display: block;
+}
+
+
+#browser {
+  overflow: hidden;
+}
+
+.grid-line {
+  stroke: rgba(0, 0, 0, 0.5);
+  stroke-width: 0.5;
+  display: flex;
+}
+
+.browser-frame {
+  fill: rgba(139, 0, 0, 0.6);
+  stroke: #000000;
+  stroke-width: 1;
+  filter: drop-shadow(0 0 10px rgba(0, 0, 0, 0.9));
+}
+
+.browser-top {
+  fill: transparent;
+}
+
+.loading-text {
+  font-family: Haettenschweiler, sans-serif;
+  font-size: 20px;
+  fill: #0c0c0c;
+}
+
+.skeleton {
+  fill: #2d2d2d;
+  rx: 4;
+  ry: 4;
+  animation: pulse 1.8s ease-in-out infinite;
+  filter: drop-shadow(0 0 3px rgba(45, 0, 243, 0.05));
+}
+
+@keyframes pulse {
+  0% {
+    fill: #2d2d2d;
+  }
+  50% {
+    fill: #505050;
+  }
+  100% {
+    fill: #2d2d2d;
+  }
+}
+
+.trace-flow {
+  stroke-width: 1;
+  fill: none;
+  stroke-dasharray: 120 600;
+  stroke-dashoffset: 720;
+  animation: flow 5s linear infinite;
+  opacity: 0.95;
+  stroke-linejoin: round;
+  filter: drop-shadow(0 0 8px currentColor) blur(0.5px);
+  color: #00ccff;
+}
+.trace-flow:nth-child(1) {
+  stroke: url(#traceGradient1);
+}
+.trace-flow:nth-child(2) {
+  stroke: url(#traceGradient2);
+}
+.trace-flow:nth-child(3) {
+  stroke: url(#traceGradient3);
+}
+.trace-flow:nth-child(4) {
+  stroke: url(#traceGradient4);
+}
+
+@keyframes flow {
+  from {
+    stroke-dashoffset: 720;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+#bgVideo {
+position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 0;
+  background: rgb(247, 7, 7); /* só aparece se o vídeo falhar */
+}
+
+
+
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  background: transparent;
+  overflow: hidden;
+}
+
+
+#startScreen {
+  position: fixed;
+  inset: 0;
+  background: black;
+  color: white;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 24px;
+  z-index: 10;
+}
+
+.profile-photo {
+  position: fixed; /* Mantém a foto fixa na tela */
+  top: 200px;       /* Ajuste a distância do topo */
+  right: 500px;     /* Ajuste a distância da direita */
+  width: 150px;    /* Defina um tamanho para a foto aparecer */
+  height: auto;
+  z-index: 9999;   /* Valor alto para garantir que fique NA FRENTE do vídeo e do loader */
+  border-radius: 50%; /* Opcional: deixa a foto redonda */
+  border: 2px solid #0a0a0a; /* Opcional: borda combinando com seu tema */
+}
+
+
+
+footer {
+    color: rgb(255, 255, 255);
+    background-image: linear-gradient(to right, rgb(131, 0, 0), black);
+    padding: 20px;
+    border: 2px solid rgb(0, 0, 0);
+    border-radius: 20px;
+    margin: 0px;
+    position: absolute;
+    right: 400px;
+    top: 400px;
+    font-family: Orbitron, sans-serif;
+    width: 300px;
+    height: 30px;
+    text-align: justify;
+}
+

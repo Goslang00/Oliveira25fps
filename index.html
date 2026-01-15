@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfólio</title>
+
+  <!-- CSS externo -->
+  <link rel="stylesheet" href="Styles.css">
+</head>
+
+<body>
+
+
+     <video id="bgVideo" autoplay muted loop playsinline>
+  <source src="bg-video.mp4" type="video/mp4">
+</video>
+
+
+  
+  <div class="main-container">
+    <div class="loader">
+      <svg
+        viewBox="0 0 900 900"
+        xmlns="http://www.w3.org/2000/svg"
+        preserveAspectRatio="none"
+      >
+        <!-- DEFINITIONS -->
+        <defs>
+          <linearGradient id="traceGradient1" x1="250" y1="120" x2="100" y2="200">
+            <stop offset="0%" stop-color="#00ccff" />
+            <stop offset="100%" stop-color="#00ccff" stop-opacity="0.5" />
+          </linearGradient>
+
+          <linearGradient id="traceGradient2" x1="650" y1="120" x2="800" y2="300">
+            <stop offset="0%" stop-color="#00ccff" />
+            <stop offset="100%" stop-color="#00ccff" stop-opacity="0.5" />
+          </linearGradient>
+
+          <linearGradient id="traceGradient3" x1="250" y1="380" x2="400" y2="400">
+            <stop offset="0%" stop-color="#00ccff" />
+            <stop offset="100%" stop-color="#00ccff" stop-opacity="0.5" />
+          </linearGradient>
+
+          <linearGradient id="traceGradient4" x1="650" y1="120" x2="500" y2="100">
+            <stop offset="0%" stop-color="#00ccff" />
+            <stop offset="100%" stop-color="#00ccff" stop-opacity="0.5" />
+          </linearGradient>
+        </defs>
+
+        <!-- GRID -->
+        <g id="grid">
+          <g>
+            <line x1="0" y1="0" x2="0" y2="100%" class="grid-line" />
+            <line x1="100" y1="0" x2="100" y2="100%" class="grid-line" />
+            <line x1="200" y1="0" x2="200" y2="100%" class="grid-line" />
+            <line x1="300" y1="0" x2="300" y2="100%" class="grid-line" />
+            <line x1="400" y1="0" x2="400" y2="100%" class="grid-line" />
+            <line x1="500" y1="0" x2="500" y2="100%" class="grid-line" />
+            <line x1="600" y1="0" x2="600" y2="100%" class="grid-line" />
+            <line x1="700" y1="0" x2="700" y2="100%" class="grid-line" />
+            <line x1="800" y1="0" x2="800" y2="100%" class="grid-line" />
+          </g>
+
+          <g>
+            <line x1="0" y1="100" x2="100%" y2="100" class="grid-line" />
+            <line x1="0" y1="200" x2="100%" y2="200" class="grid-line" />
+            <line x1="0" y1="300" x2="100%" y2="300" class="grid-line" />
+            <line x1="0" y1="400" x2="100%" y2="400" class="grid-line" />
+            <line x1="0" y1="500" x2="100%" y2="500" class="grid-line" />
+            <line x1="0" y1="600" x2="100%" y2="600" class="grid-line" />
+            <line x1="0" y1="700" x2="100%" y2="700" class="grid-line" />
+            <line x1="0" y1="800" x2="100%" y2="800" class="grid-line" />
+          </g>
+        </g>
+
+        <!-- BROWSER MOCK -->
+        <g id="browser" transform="translate(0, 200)">
+  <rect x="250" y="120" width="400" height="260" rx="8" class="browser-frame" />
+  <rect x="250" y="120" width="400" height="30" rx="8" class="browser-top" />
+  <text x="450" y="142" text-anchor="middle" class="loading-text">Oliveira25Fps</text>
+
+        <text x="270" y="175" fill="#0000CD" font-family="serif" font-size="20" font-weight="bold">Portifólio</text>
+  
+  <!-- Subtítulo ou Descrição -->
+  <text x="270" y="202" fill="#aaaaaa" font-family="system-ui" font-size="14">
+maybe developer</text>
+  
+  <!-- Bloco de texto (usando tspan para quebrar linhas) -->
+  <text x="270" y="235" fill="#0000CD" font-family="Georgia", serif font-size="12">
+    <tspan x="270" dy="1.2em">studying javascript</tspan>
+    <tspan x="270" dy="1.2em">Python</tspan>
+    <tspan x="270" dy="1.2em">Front End</tspan>
+  </text>
+
+  <!-- Rodapé ou Botão -->
+  <text x="270" y="355" fill="#00ccff" font-family="Arial" font-size="14" font-weight="bold"><a href="https://github.com/Goslang00" target="_blank">SAIBA MAIS</a></text>
+</g>
+
+        <!-- TRACES -->
+        <g id="traces" transform="translate(0, 200)">
+          <path d="M100 300 H250 V120" class="trace-flow" />
+          <path d="M800 200 H650 V380" class="trace-flow" />
+          <path d="M400 520 V380 H250" class="trace-flow" />
+          <path d="M500 50 V120 H650" class="trace-flow" />
+        </g>
+      </svg>
+    </div>
+
+   <img src="https://i.pinimg.com/736x/c9/22/72/c92272480d4e3d0ed396dc92e9d817eb.jpg" alt="referencia foto de perfil" class="profile-photo">
+
+   <footer>
+        <p>&copy; Oliveira 2026</p>
+  </footer> 
+
+  </div>
+
+
+
+  <!-- TELA DE ENTRADA (CLIQUE) -->
+  <div id="startScreen">
+    Clique em qualquer lugar para entrar
+  </div>
+
+  <!-- MÚSICA -->
+  <audio id="music" preload="auto" loop fade-in="3">
+    <source src="SpotiDownloader.com - Highway to Hell - AC_DC.mp3" type="audio/mpeg">
+  </audio>
+
+<script>
+  const music = document.getElementById("music");
+  const startScreen = document.getElementById("startScreen");
+
+  startScreen.addEventListener("click", () => {
+    music.play().then(() => {
+      console.log("Música tocando");
+    }).catch(err => {
+      console.error("Erro ao tocar música:", err);
+    });
+
+    startScreen.style.display = "none";
+  });
+  document.addEventListener("click", startSite, { once: true });
+</script>
+
+
+
+</body>
+</html>
